@@ -1,0 +1,1751 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "claude-sonnet-5",
+      "object": "model",
+      "created": 1782777600,
+      "owned_by": "anthropic",
+      "name": "Claude Sonnet 5",
+      "description": "Near-Opus coding and agentic quality at Sonnet cost.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-06-30",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 140000000,
+          "outputPer1MMicroCents": 700000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-fable-5-2",
+      "object": "model",
+      "created": 1794182400,
+      "owned_by": "anthropic",
+      "name": "Claude Fable 5.2",
+      "description": "Anthropic's most capable model — frontier reasoning and long-horizon agentic work, at a lower list price than Fable 5.1.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-11-09",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 560000000,
+          "outputPer1MMicroCents": 2800000000,
+          "cacheReadRatio": 0.025
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-fable-5-1",
+      "object": "model",
+      "created": 1788220800,
+      "owned_by": "anthropic",
+      "name": "Claude Fable 5.1",
+      "description": "Frontier reasoning and long-horizon agents — the model Fable 5.2 succeeds.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-09-01",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 700000000,
+          "outputPer1MMicroCents": 3500000000,
+          "cacheReadRatio": 0.025
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-fable-5",
+      "object": "model",
+      "created": 1780963200,
+      "owned_by": "anthropic",
+      "name": "Claude Fable 5",
+      "description": "Frontier reasoning and long-horizon agents — the model Fable 5.1 succeeds.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-06-09",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 700000000,
+          "outputPer1MMicroCents": 3500000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "object": "model",
+      "created": 1790035200,
+      "owned_by": "anthropic",
+      "name": "Claude Opus 5.5",
+      "description": "Anthropic's newest Opus — long-running agentic coding and knowledge work, for less than Opus 5.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-09-22",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 280000000,
+          "outputPer1MMicroCents": 1400000000,
+          "cacheReadRatio": 0.05
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-opus-5",
+      "object": "model",
+      "created": 1784851200,
+      "owned_by": "anthropic",
+      "name": "Claude Opus 5",
+      "description": "Near-flagship Opus reasoning at half the price of Fable 5 — vision and agentic coding.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-07-24",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 350000000,
+          "outputPer1MMicroCents": 1750000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-opus-4-8",
+      "object": "model",
+      "created": 1779926400,
+      "owned_by": "anthropic",
+      "name": "Claude Opus 4.8",
+      "description": "Anthropic Opus 4.8 — stronger agentic coding and honesty.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-05-28",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 350000000,
+          "outputPer1MMicroCents": 1750000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-opus-4-7",
+      "object": "model",
+      "created": 1776297600,
+      "owned_by": "anthropic",
+      "name": "Claude Opus 4.7",
+      "description": "Anthropic Opus 4.7 — previous-generation Opus; reasoning and vision.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-04-16",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 350000000,
+          "outputPer1MMicroCents": 1750000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-opus-4-6",
+      "object": "model",
+      "created": 1770249600,
+      "owned_by": "anthropic",
+      "name": "Claude Opus 4.6",
+      "description": "Anthropic Opus 4.6 — deep reasoning, exceptional agentic ability.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-02-05",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 350000000,
+          "outputPer1MMicroCents": 1750000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "object": "model",
+      "created": 1790553600,
+      "owned_by": "anthropic",
+      "name": "Claude Sonnet 5.5",
+      "description": "Anthropic's balance of speed and intelligence, with adaptive thinking.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-09-28",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 140000000,
+          "outputPer1MMicroCents": 700000000,
+          "cacheReadRatio": 0.05
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "object": "model",
+      "created": 1771286400,
+      "owned_by": "anthropic",
+      "name": "Claude Sonnet 4.6",
+      "description": "Balanced speed/quality — the everyday production workhorse, elite coding.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-02-17",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 210000000,
+          "outputPer1MMicroCents": 1050000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "object": "model",
+      "created": 1791331200,
+      "owned_by": "anthropic",
+      "name": "Claude Haiku 5.5",
+      "description": "Anthropic's fastest model — high-volume classification, extraction, routing and sub-agent work, with adaptive thinking.",
+      "context_length": 1000000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-10-07",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 7000000,
+          "outputPer1MMicroCents": 35000000,
+          "longContext": {
+            "aboveInputTokens": 100000,
+            "inputMultiplier": 5,
+            "outputMultiplier": 5
+          }
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "object": "model",
+      "created": 1760486400,
+      "owned_by": "anthropic",
+      "name": "Claude Haiku 4.5",
+      "description": "Anthropic Haiku 4.5 — fast and cost-efficient.",
+      "context_length": 200000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "vision",
+          "function",
+          "streaming"
+        ],
+        "released_at": "2025-10-15",
+        "context_window": 200000,
+        "max_output_tokens": 64000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "inputPer1MMicroCents": 70000000,
+          "outputPer1MMicroCents": 350000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "object": "model",
+      "created": 1794873600,
+      "owned_by": "openai",
+      "name": "GPT-6.2 Astra",
+      "description": "OpenAI's GPT-6.2 flagship for the hardest, longest projects — priced below GPT-6 Astra.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-11-17",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheReadRatio": 0.05,
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 320000000,
+          "outputPer1MMicroCents": 1600000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "object": "model",
+      "created": 1794873600,
+      "owned_by": "openai",
+      "name": "GPT-6.2 Sol",
+      "description": "OpenAI's everyday GPT-6.2 model for coding and agents at scale — GPT-6 Sol's price, with cheaper cache reads.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-11-17",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheReadRatio": 0.05,
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 80000000,
+          "outputPer1MMicroCents": 400000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "object": "model",
+      "created": 1790640000,
+      "owned_by": "openai",
+      "name": "GPT-6.1 Sol",
+      "description": "Near-Astra performance for complex work, at GPT-6 Sol's price.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-09-29",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheReadRatio": 0.05,
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 80000000,
+          "outputPer1MMicroCents": 400000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "object": "model",
+      "created": 1792972800,
+      "owned_by": "openai",
+      "name": "GPT-6.1 Terra",
+      "description": "OpenAI's fast, efficient GPT-6.1 model for high-volume work — half GPT-6.1 Sol's price.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-10-26",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheReadRatio": 0.05,
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 40000000,
+          "outputPer1MMicroCents": 200000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "object": "model",
+      "created": 1788393600,
+      "owned_by": "openai",
+      "name": "GPT-6 Astra",
+      "description": "OpenAI's GPT-6 flagship — frontier reasoning and long-horizon agentic coding.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-09-03",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 400000000,
+          "outputPer1MMicroCents": 2000000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "object": "model",
+      "created": 1790035200,
+      "owned_by": "openai",
+      "name": "GPT-6 Sol",
+      "description": "GPT-6 for complex coding and agentic workflows — at a fifth of GPT-6 Astra's price.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-09-22",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 80000000,
+          "outputPer1MMicroCents": 400000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "object": "model",
+      "created": 1790035200,
+      "owned_by": "openai",
+      "name": "GPT-6 Luna",
+      "description": "OpenAI's most efficient GPT-6 — focused, high-volume tasks.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-09-22",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 4000000,
+          "outputPer1MMicroCents": 20000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "object": "model",
+      "created": 1783555200,
+      "owned_by": "openai",
+      "name": "GPT-5.6 Sol",
+      "description": "OpenAI's GPT-5.6 flagship — top-tier reasoning and agentic coding.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-07-09",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 200000000,
+          "outputPer1MMicroCents": 1200000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-5-6-terra",
+      "object": "model",
+      "created": 1783555200,
+      "owned_by": "openai",
+      "name": "GPT-5.6 Terra",
+      "description": "GPT-5.6 mid tier — the everyday workhorse of the 5.6 family.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-07-09",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "cacheWriteRatio": 1.25,
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 70000000,
+          "outputPer1MMicroCents": 420000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-5-5",
+      "object": "model",
+      "created": 1776988800,
+      "owned_by": "openai",
+      "name": "GPT-5.5",
+      "description": "OpenAI GPT-5.5 — flagship reasoning and agentic tool use.",
+      "context_length": 1050000,
+      "kunavo": {
+        "category": "text",
+        "endpoint": "chat",
+        "capabilities": [
+          "function",
+          "streaming",
+          "thinking",
+          "long-context"
+        ],
+        "released_at": "2026-04-24",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_1m_tokens",
+          "longContext": {
+            "aboveInputTokens": 272000,
+            "inputMultiplier": 2,
+            "outputMultiplier": 1.5
+          },
+          "inputPer1MMicroCents": 200000000,
+          "outputPer1MMicroCents": 1200000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "nano-banana",
+      "object": "model",
+      "created": 1756166400,
+      "owned_by": "google",
+      "name": "Nano Banana",
+      "description": "Gemini's native image generation — strong character consistency.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2025-08-26",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 2730000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "nano-banana-2",
+      "object": "model",
+      "created": 1772064000,
+      "owned_by": "google",
+      "name": "Nano Banana 2",
+      "description": "Newer Nano Banana — improved fidelity and prompt adherence.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2026-02-26",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 4690000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "1K",
+          "options": [
+            {
+              "id": "1K",
+              "price_usd": 0.0469
+            },
+            {
+              "id": "2K",
+              "price_usd": 0.0707
+            },
+            {
+              "id": "4K",
+              "price_usd": 0.1057
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "nano-banana-2-1",
+      "object": "model",
+      "created": 1791244800,
+      "owned_by": "google",
+      "name": "Nano Banana 2.1",
+      "description": "Google's Nano Banana 2.1 at 4K — sharper detail and accurate text inside the image.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2026-10-06",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 7900000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "4K",
+          "options": [
+            {
+              "id": "4K",
+              "price_usd": 0.079
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "nano-banana-2-lite",
+      "object": "model",
+      "created": 1782777600,
+      "owned_by": "google",
+      "name": "Nano Banana 2 Lite",
+      "description": "Gemini 3.1 Flash-Lite Image — ~4s generations for fast, high-volume iteration.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2026-06-30",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 2550000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "nano-banana-pro",
+      "object": "model",
+      "created": 1763596800,
+      "owned_by": "google",
+      "name": "Nano Banana Pro",
+      "description": "Google's premium Nano Banana — top-tier fidelity and instruction following.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2025-11-20",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 6700000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "2K",
+          "options": [
+            {
+              "id": "2K",
+              "price_usd": 0.067
+            },
+            {
+              "id": "4K",
+              "price_usd": 0.12
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-image-2",
+      "object": "model",
+      "created": 1776729600,
+      "owned_by": "openai",
+      "name": "GPT-Image-2",
+      "description": "OpenAI's latest native image model — strong prompt understanding.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2026-04-21",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 6330000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "1K",
+          "options": [
+            {
+              "id": "1K",
+              "price_usd": 0.0633
+            },
+            {
+              "id": "2K",
+              "price_usd": 0.0633
+            },
+            {
+              "id": "4K",
+              "price_usd": 0.0633
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "ideogram-v3",
+      "object": "model",
+      "created": 1742947200,
+      "owned_by": "ideogram",
+      "name": "Ideogram v3",
+      "description": "Best-in-class text rendering inside images — posters, UI mockups.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2025-03-26",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 5250000
+        },
+        "tiers": {
+          "parameter": "rendering_speed",
+          "default": "BALANCED",
+          "options": [
+            {
+              "id": "TURBO",
+              "price_usd": 0.02625
+            },
+            {
+              "id": "BALANCED",
+              "price_usd": 0.0525
+            },
+            {
+              "id": "QUALITY",
+              "price_usd": 0.075
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "grok-imagine-image-2",
+      "object": "model",
+      "created": 1786060800,
+      "owned_by": "xai",
+      "name": "Grok Imagine Image 2.0",
+      "description": "xAI's second-generation image model — photorealistic scenes and legible text.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image",
+        "capabilities": [
+          "text-to-image"
+        ],
+        "released_at": "2026-08-07",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 2800000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "nano-banana-edit",
+      "object": "model",
+      "created": 1756166400,
+      "owned_by": "google",
+      "name": "Nano Banana Edit",
+      "description": "Image-to-image editor — multi-turn edits with consistency.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image_edit",
+        "capabilities": [
+          "image-to-image",
+          "multi-image-input"
+        ],
+        "released_at": "2025-08-26",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": 10,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 2730000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "gpt-image-2-edit",
+      "object": "model",
+      "created": 1776729600,
+      "owned_by": "openai",
+      "name": "GPT-Image-2 Edit",
+      "description": "GPT-Image-2 image-to-image — edit and remix existing images.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image_edit",
+        "capabilities": [
+          "image-to-image",
+          "multi-image-input"
+        ],
+        "released_at": "2026-04-21",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": 16,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 6330000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "1K",
+          "options": [
+            {
+              "id": "1K",
+              "price_usd": 0.0633
+            },
+            {
+              "id": "2K",
+              "price_usd": 0.0633
+            },
+            {
+              "id": "4K",
+              "price_usd": 0.0633
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "ideogram-v3-edit",
+      "object": "model",
+      "created": 1742947200,
+      "owned_by": "ideogram",
+      "name": "Ideogram v3 Edit",
+      "description": "Ideogram v3 edit — mask-based inpainting with text rendering.",
+      "kunavo": {
+        "category": "image",
+        "endpoint": "image_edit",
+        "capabilities": [
+          "image-to-image",
+          "inpainting"
+        ],
+        "released_at": "2025-03-26",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_image",
+          "perCallMicroCents": 5250000
+        },
+        "tiers": {
+          "parameter": "rendering_speed",
+          "default": "BALANCED",
+          "options": [
+            {
+              "id": "TURBO",
+              "price_usd": 0.02625
+            },
+            {
+              "id": "BALANCED",
+              "price_usd": 0.0525
+            },
+            {
+              "id": "QUALITY",
+              "price_usd": 0.075
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "veo-3",
+      "object": "model",
+      "created": 1760486400,
+      "owned_by": "google",
+      "name": "Veo 3.1 Fast",
+      "description": "Google Veo 3.1 Fast — native audio, multi-image reference control, extended clips.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame",
+          "reference-image"
+        ],
+        "released_at": "2025-10-15",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": 3,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_call",
+          "perCallMicroCents": 36000000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "720p",
+              "price_usd": 0.36
+            },
+            {
+              "id": "1080p",
+              "price_usd": 0.42
+            },
+            {
+              "id": "4k",
+              "price_usd": 1.08
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "veo-3-quality",
+      "object": "model",
+      "created": 1760486400,
+      "owned_by": "google",
+      "name": "Veo 3.1 Quality",
+      "description": "Google Veo 3.1 Quality tier — best fidelity, slower + pricier than Fast.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame"
+        ],
+        "released_at": "2025-10-15",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_call",
+          "perCallMicroCents": 160000000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "720p",
+              "price_usd": 1.6
+            },
+            {
+              "id": "1080p",
+              "price_usd": 1.6
+            },
+            {
+              "id": "4k",
+              "price_usd": 2.4
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "veo-3-lite",
+      "object": "model",
+      "created": 1760486400,
+      "owned_by": "google",
+      "name": "Veo 3.1 Lite",
+      "description": "Google Veo 3.1 Lite — the budget tier for storyboarding and previews.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame",
+          "reference-image"
+        ],
+        "released_at": "2025-10-15",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": 3,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_call",
+          "perCallMicroCents": 18000000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "720p",
+              "price_usd": 0.18
+            },
+            {
+              "id": "1080p",
+              "price_usd": 0.224
+            }
+          ]
+        },
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "seedance-2",
+      "object": "model",
+      "created": 1770854400,
+      "owned_by": "bytedance",
+      "name": "Seedance 2",
+      "description": "ByteDance Seedance 2 — text-to-video, native audio, references.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame",
+          "reference-image"
+        ],
+        "released_at": "2026-02-12",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": 9,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 24600000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "480p",
+              "price_usd": 0.114
+            },
+            {
+              "id": "720p",
+              "price_usd": 0.246
+            },
+            {
+              "id": "1080p",
+              "price_usd": 0.612
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 4,
+          "max": 15,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "seedance-2-fast",
+      "object": "model",
+      "created": 1770854400,
+      "owned_by": "bytedance",
+      "name": "Seedance 2 Fast",
+      "description": "Faster, cheaper Seedance 2 — good for previews and high-volume.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame",
+          "reference-image"
+        ],
+        "released_at": "2026-02-12",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": 9,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 19800000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "480p",
+              "price_usd": 0.093
+            },
+            {
+              "id": "720p",
+              "price_usd": 0.198
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 4,
+          "max": 15,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "seedance-2-5",
+      "object": "model",
+      "created": 1785456000,
+      "owned_by": "bytedance",
+      "name": "Seedance 2.5",
+      "description": "ByteDance Seedance 2.5 — up to 30s clips, multimodal references, precise editing.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame",
+          "reference-image"
+        ],
+        "released_at": "2026-07-31",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": 30,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 37840000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "480p",
+              "price_usd": 0.1764
+            },
+            {
+              "id": "720p",
+              "price_usd": 0.3784
+            },
+            {
+              "id": "1080p",
+              "price_usd": 0.7392
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 4,
+          "max": 30,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "seedance-2-mini",
+      "object": "model",
+      "created": 1781481600,
+      "owned_by": "bytedance",
+      "name": "Seedance 2.0 Mini",
+      "description": "Cheapest Seedance 2 — 480p/720p only, built for high-volume drafts and previews.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame",
+          "reference-image"
+        ],
+        "released_at": "2026-06-15",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": 9,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 5260000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "480p",
+              "price_usd": 0.0245
+            },
+            {
+              "id": "720p",
+              "price_usd": 0.0526
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 4,
+          "max": 15,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "wan-2-7",
+      "object": "model",
+      "created": 1775433600,
+      "owned_by": "alibaba",
+      "name": "Wan 2.7",
+      "description": "Alibaba Wan 2.7 — strong cinematic text-to-video.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video"
+        ],
+        "released_at": "2026-04-06",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 9600000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "720p",
+              "price_usd": 0.096
+            },
+            {
+              "id": "1080p",
+              "price_usd": 0.144
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 2,
+          "max": 15,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "gemini-omni-flash-1-2",
+      "object": "model",
+      "created": 1793836800,
+      "owned_by": "google",
+      "name": "Gemini Omni 1.2 Flash",
+      "description": "Google's Gemini Omni 1.2 Flash at 1080p — clips of 3 to 15 seconds with native audio.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame",
+          "reference-image"
+        ],
+        "released_at": "2026-11-05",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": 6,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 6240000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "1080p",
+          "options": [
+            {
+              "id": "1080p",
+              "price_usd": 0.0624
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 3,
+          "max": 15,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "minimax-h3",
+      "object": "model",
+      "created": 1785456000,
+      "owned_by": "minimax",
+      "name": "MiniMax H3",
+      "description": "MiniMax's flagship video model — 768p or 2K clips with native audio, from a prompt.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video"
+        ],
+        "released_at": "2026-07-31",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 5000000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "768P",
+          "options": [
+            {
+              "id": "768P",
+              "price_usd": 0.05
+            },
+            {
+              "id": "2K",
+              "price_usd": 0.08
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 4,
+          "max": 15,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "grok-imagine-video-1-5",
+      "object": "model",
+      "created": 1780099200,
+      "owned_by": "xai",
+      "name": "Grok Imagine Video 1.5",
+      "description": "xAI's Grok Imagine Video 1.5 — text or image to video with native audio, up to 15 seconds.",
+      "kunavo": {
+        "category": "video",
+        "endpoint": "video",
+        "capabilities": [
+          "text-to-video",
+          "image-to-video",
+          "first-last-frame"
+        ],
+        "released_at": "2026-05-30",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_second",
+          "perSecondMicroCents": 4200000
+        },
+        "tiers": {
+          "parameter": "resolution",
+          "default": "720p",
+          "options": [
+            {
+              "id": "480p",
+              "price_usd": 0.024
+            },
+            {
+              "id": "720p",
+              "price_usd": 0.042
+            },
+            {
+              "id": "1080p",
+              "price_usd": 0.075
+            }
+          ]
+        },
+        "duration_seconds": {
+          "min": 1,
+          "max": 15,
+          "default": 5
+        }
+      }
+    },
+    {
+      "id": "suno-v5",
+      "object": "model",
+      "created": 1758585600,
+      "owned_by": "suno",
+      "name": "Suno V5",
+      "description": "Best-in-class AI music generation — vocals, lyrics, style blending.",
+      "kunavo": {
+        "category": "audio",
+        "endpoint": "audio_music",
+        "capabilities": [
+          "text-to-music"
+        ],
+        "released_at": "2025-09-23",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_call",
+          "perCallMicroCents": 9000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    },
+    {
+      "id": "suno-v5-5",
+      "object": "model",
+      "created": 1774569600,
+      "owned_by": "suno",
+      "name": "Suno V5.5",
+      "description": "Newest Suno — higher fidelity and longer generations.",
+      "kunavo": {
+        "category": "audio",
+        "endpoint": "audio_music",
+        "capabilities": [
+          "text-to-music"
+        ],
+        "released_at": "2026-03-27",
+        "context_window": null,
+        "max_output_tokens": null,
+        "max_reference_images": null,
+        "max_input_images": null,
+        "billing": {
+          "unit": "per_call",
+          "perCallMicroCents": 9000000
+        },
+        "tiers": null,
+        "duration_seconds": null
+      }
+    }
+  ]
+}

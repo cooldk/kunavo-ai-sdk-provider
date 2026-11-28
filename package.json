@@ -1,0 +1,75 @@
+{
+  "name": "kunavo-ai-sdk-provider",
+  "version": "0.1.0",
+  "description": "Kunavo provider for the Vercel AI SDK: text, image and video models of the Kunavo AI gateway through one API key.",
+  "keywords": [
+    "ai",
+    "ai-sdk",
+    "vercel-ai",
+    "ai-sdk-provider",
+    "kunavo",
+    "ai-gateway",
+    "llm-gateway",
+    "claude",
+    "gpt",
+    "image-generation",
+    "video-generation"
+  ],
+  "homepage": "https://kunavo.com",
+  "bugs": {
+    "url": "https://github.com/cooldk/kunavo-ai-sdk-provider/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cooldk/kunavo-ai-sdk-provider.git"
+  },
+  "license": "MIT",
+  "author": "Kunavo (https://kunavo.com)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.67",
+    "@ai-sdk/provider": "^4.0.26",
+    "@ai-sdk/provider-utils": "^5.0.58"
+  },
+  "peerDependencies": {
+    "ai": ">=7.0.56",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "ai": "^7.0.137",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.7",
+    "zod": "^4.6.6"
+  },
+  "peerDependenciesMeta": {
+    "ai": {
+      "optional": true
+    }
+  }
+}
